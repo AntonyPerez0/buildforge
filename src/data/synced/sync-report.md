@@ -1,4 +1,4 @@
-# BuildForge nightly sync — 2026-12-02
+# BuildForge nightly sync — 2026-12-03
 
 | Source | Index | Result |
 | --- | --- | --- |
@@ -14,20 +14,6 @@
 | Icy Veins Leveling tier list | https://www.icy-veins.com/d4/guides/leveling-tier-list/ | 23 guides across 3 tiers (read live) |
 | Icy Veins Raid & PvP tier list | https://www.icy-veins.com/wow-forever/tier-list-hub | 0 verified tiers kept (failed (HTTP 403)) |
 
-118 guides indexed · 31 carried from earlier runs · 150 tier placements across 5 tier lists
-
-Tier changes this run:
-
-- Maxroll Endgame: Double Swing Barbarian B → A (vs last live read 2026-11-30)
-- Maxroll Endgame: Hammer Of The Ancients Barbarian B → A (vs last live read 2026-11-30)
-- Maxroll Endgame: Kick Death Blow A → B (vs last live read 2026-11-30)
-- Maxroll Endgame: Upheaval Barbarian A → B (vs last live read 2026-11-30)
-- Maxroll Leveling: Blazing Scream Warlock Leveling B → S (vs last live read 2026-11-30)
-- Maxroll Leveling: Incinerate Sorcerer Leveling B → A (vs last live read 2026-11-30)
-- Maxroll Leveling: Double Swing Barbarian Leveling B → A (vs last live read 2026-11-30)
-- Maxroll Leveling: Apocalypse Warlock Leveling A → B (vs last live read 2026-11-30)
-- Maxroll Leveling: Minion Warlock Leveling A → B (vs last live read 2026-11-30)
-- Maxroll Leveling: Dread Claws Warlock Leveling A → B (vs last live read 2026-11-30)
-- Icy Veins Leveling: Lightning Storm Druid Leveling A → S (vs last live read 2026-11-30)
+115 guides indexed · 34 carried from earlier runs · 150 tier placements across 5 tier lists
 
 Verify or correct tiers in `src/data/synced/curated-meta.json` — they apply when a list has no clean live read in the last 30 days, or immediately with `npm run sync -- --offline --curated`.
