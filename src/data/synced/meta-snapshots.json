@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generator": "scripts/sync-meta.mjs",
-    "fetchedAt": "2026-12-05",
+    "fetchedAt": "2026-12-06",
     "note": "Generated layer. Tiers come from Maxroll / Icy Veins tier lists (read live when they parse, otherwise the human-verified curated-meta.json values). Never reproduce guide content — link to it.",
     "userAgent": "BuildForgeSync/1.1 (open-source build companion; +https://github.com/AntonyPerez0/buildforge)"
   },
@@ -13,10 +13,10 @@
       "list": "Endgame",
       "url": "https://maxroll.gg/d4/tierlists/endgame-tier-list",
       "sourceUpdated": "2026-09-26",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
       "note": "Overall endgame list for Season 15. A/B/C rows here are the verified subset — open the full list for every entry.",
       "status": "auto",
-      "result": "85 guides across 5 tiers"
+      "result": "83 guides across 5 tiers"
     },
     {
       "id": "icyveins-d4-endgame",
@@ -36,7 +36,7 @@
       "list": "Leveling",
       "url": "https://maxroll.gg/d4/tierlists/leveling-tier-list",
       "sourceUpdated": "2026-09-14",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
       "status": "auto",
       "result": "35 guides across 4 tiers"
     },
@@ -46,7 +46,7 @@
       "game": "d4",
       "list": "Leveling",
       "url": "https://www.icy-veins.com/d4/guides/leveling-tier-list/",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
       "status": "auto",
       "result": "23 guides across 3 tiers"
     },
@@ -74,14 +74,6 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "S",
-      "build": "Dance Of Knives Rogue",
-      "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/dance-of-knives-rogue-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "S",
       "build": "Ball Lightning Sorcerer",
       "className": "Sorcerer",
       "url": "https://maxroll.gg/d4/build-guides/ball-lightning-sorcerer-guide",
@@ -98,17 +90,33 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "S",
-      "build": "Firewall Sorcerer",
-      "className": "Sorcerer",
-      "url": "https://maxroll.gg/d4/build-guides/firewall-sorcerer-guide",
+      "build": "Shield Charge Paladin",
+      "className": "Paladin",
+      "url": "https://maxroll.gg/d4/build-guides/shield-charge-paladin-guide",
       "auto": true
     },
     {
       "list": "maxroll-d4-endgame",
       "tier": "S",
-      "build": "Shield Charge Paladin",
-      "className": "Paladin",
-      "url": "https://maxroll.gg/d4/build-guides/shield-charge-paladin-guide",
+      "build": "Flurry Rogue",
+      "className": "Rogue",
+      "url": "https://maxroll.gg/d4/build-guides/flurry-rogue-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "S",
+      "build": "Dance Of Knives Rogue",
+      "className": "Rogue",
+      "url": "https://maxroll.gg/d4/build-guides/dance-of-knives-rogue-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "S",
+      "build": "Meteor Sorcerer",
+      "className": "Sorcerer",
+      "url": "https://maxroll.gg/d4/build-guides/meteor-sorcerer-guide",
       "auto": true
     },
     {
@@ -122,33 +130,25 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
+      "build": "Auradin",
+      "className": "Paladin",
+      "url": "https://maxroll.gg/d4/build-guides/auradin-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Firewall Sorcerer",
+      "className": "Sorcerer",
+      "url": "https://maxroll.gg/d4/build-guides/firewall-sorcerer-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
       "build": "Heartseeker Rogue Specialized",
       "className": "Rogue",
       "url": "https://maxroll.gg/d4/build-guides/heartseeker-rogue-specialized-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Blazing Scream Warlock",
-      "className": "Warlock",
-      "url": "https://maxroll.gg/d4/build-guides/blazing-scream-warlock-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Lacerate Druid",
-      "className": "Druid",
-      "url": "https://maxroll.gg/d4/build-guides/lacerate-druid-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Rain Of Arrows Rogue",
-      "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/rain-of-arrows-rogue-guide",
       "auto": true
     },
     {
@@ -162,9 +162,65 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
+      "build": "Lacerate Druid",
+      "className": "Druid",
+      "url": "https://maxroll.gg/d4/build-guides/lacerate-druid-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Doom Warlock",
+      "className": "Warlock",
+      "url": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Rain Of Arrows Rogue",
+      "className": "Rogue",
+      "url": "https://maxroll.gg/d4/build-guides/rain-of-arrows-rogue-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Blazing Scream Warlock",
+      "className": "Warlock",
+      "url": "https://maxroll.gg/d4/build-guides/blazing-scream-warlock-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Poison Barrage Rogue",
+      "className": "Rogue",
+      "url": "https://maxroll.gg/d4/build-guides/poison-barrage-rogue-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
       "build": "Blizzard Sorcerer",
       "className": "Sorcerer",
       "url": "https://maxroll.gg/d4/build-guides/blizzard-sorcerer-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Shadow Rogue",
+      "className": "Rogue",
+      "url": "https://maxroll.gg/d4/build-guides/shadow-rogue-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Death Trap Rogue",
+      "className": "Rogue",
+      "url": "https://maxroll.gg/d4/build-guides/death-trap-rogue-guide",
       "auto": true
     },
     {
@@ -181,14 +237,6 @@
       "build": "Rend Barbarian",
       "className": "Barbarian",
       "url": "https://maxroll.gg/d4/build-guides/rend-barbarian-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Flurry Rogue",
-      "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/flurry-rogue-guide",
       "auto": true
     },
     {
@@ -234,6 +282,14 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
+      "build": "Golem Necromancer",
+      "className": "Necromancer",
+      "url": "https://maxroll.gg/d4/build-guides/golem-necromancer-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
       "build": "Penetrating Shot Rogue",
       "className": "Rogue",
       "url": "https://maxroll.gg/d4/build-guides/penetrating-shot-rogue-guide",
@@ -250,30 +306,6 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
-      "build": "Death Trap Rogue",
-      "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/death-trap-rogue-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Doom Warlock",
-      "className": "Warlock",
-      "url": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Auradin",
-      "className": "Paladin",
-      "url": "https://maxroll.gg/d4/build-guides/auradin-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
       "build": "Shield Of Retribution Paladin",
       "className": "Paladin",
       "url": "https://maxroll.gg/d4/build-guides/shield-of-retribution-paladin-guide",
@@ -285,14 +317,6 @@
       "build": "Cataclysm Druid",
       "className": "Druid",
       "url": "https://maxroll.gg/d4/build-guides/cataclysm-druid-build-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Twisting Blades Rogue",
-      "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/twisting-blades-rogue-guide",
       "auto": true
     },
     {
@@ -338,17 +362,17 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
-      "build": "Hammer Of The Ancients Barbarian",
-      "className": "Barbarian",
-      "url": "https://maxroll.gg/d4/build-guides/hammer-of-the-ancients-barbarian-guide",
+      "build": "Thrash Spiritborn",
+      "className": "Spiritborn",
+      "url": "https://maxroll.gg/d4/build-guides/thrash-spiritborn-guide",
       "auto": true
     },
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
-      "build": "Shred Druid",
-      "className": "Druid",
-      "url": "https://maxroll.gg/d4/build-guides/shred-druid-guide",
+      "build": "Hammer Of The Ancients Barbarian",
+      "className": "Barbarian",
+      "url": "https://maxroll.gg/d4/build-guides/hammer-of-the-ancients-barbarian-guide",
       "auto": true
     },
     {
@@ -370,25 +394,9 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
-      "build": "Meteor Sorcerer",
-      "className": "Sorcerer",
-      "url": "https://maxroll.gg/d4/build-guides/meteor-sorcerer-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
       "build": "Trampleslide Druid",
       "className": "Druid",
       "url": "https://maxroll.gg/d4/build-guides/trampleslide-druid-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "A",
-      "build": "Dash Rogue",
-      "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/dash-rogue-guide",
       "auto": true
     },
     {
@@ -402,9 +410,9 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
-      "build": "Shadow Rogue",
+      "build": "Twisting Blades Rogue",
       "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/shadow-rogue-guide",
+      "url": "https://maxroll.gg/d4/build-guides/twisting-blades-rogue-guide",
       "auto": true
     },
     {
@@ -418,9 +426,17 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
-      "build": "Poison Barrage Rogue",
-      "className": "Rogue",
-      "url": "https://maxroll.gg/d4/build-guides/poison-barrage-rogue-guide",
+      "build": "Shred Druid",
+      "className": "Druid",
+      "url": "https://maxroll.gg/d4/build-guides/shred-druid-guide",
+      "auto": true
+    },
+    {
+      "list": "maxroll-d4-endgame",
+      "tier": "A",
+      "build": "Earthquake Barbarian",
+      "className": "Barbarian",
+      "url": "https://maxroll.gg/d4/build-guides/earthquake-barbarian-guide",
       "auto": true
     },
     {
@@ -434,9 +450,9 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "A",
-      "build": "Earthquake Barbarian",
-      "className": "Barbarian",
-      "url": "https://maxroll.gg/d4/build-guides/earthquake-barbarian-guide",
+      "build": "Dash Rogue",
+      "className": "Rogue",
+      "url": "https://maxroll.gg/d4/build-guides/dash-rogue-guide",
       "auto": true
     },
     {
@@ -445,22 +461,6 @@
       "build": "Kick Death Blow",
       "className": "Unknown",
       "url": "https://maxroll.gg/d4/build-guides/kick-death-blow-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "B",
-      "build": "Golem Necromancer",
-      "className": "Necromancer",
-      "url": "https://maxroll.gg/d4/build-guides/golem-necromancer-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "B",
-      "build": "Thrash Spiritborn",
-      "className": "Spiritborn",
-      "url": "https://maxroll.gg/d4/build-guides/thrash-spiritborn-guide",
       "auto": true
     },
     {
@@ -642,14 +642,6 @@
     {
       "list": "maxroll-d4-endgame",
       "tier": "B",
-      "build": "Rake Spiritborn",
-      "className": "Spiritborn",
-      "url": "https://maxroll.gg/d4/build-guides/rake-spiritborn-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "B",
       "build": "Brandish Paladin",
       "className": "Paladin",
       "url": "https://maxroll.gg/d4/build-guides/brandish-paladin-guide",
@@ -709,14 +701,6 @@
       "build": "Razor Wings Spiritborn",
       "className": "Spiritborn",
       "url": "https://maxroll.gg/d4/build-guides/razor-wings-spiritborn-guide",
-      "auto": true
-    },
-    {
-      "list": "maxroll-d4-endgame",
-      "tier": "C",
-      "build": "Bone Spear Necromancer",
-      "className": "Necromancer",
-      "url": "https://maxroll.gg/d4/build-guides/bone-spear-necromancer-guide",
       "auto": true
     },
     {
@@ -1277,7 +1261,7 @@
           "label": "Icy Veins Whirlwind Barbarian"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-rapidfirerogue",
@@ -1298,7 +1282,7 @@
           "label": "Icy Veins Rapid Fire Rogue"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-danceofknivesrogue",
@@ -1319,7 +1303,7 @@
           "label": "Icy Veins Dance of Knives Rogue"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-blazingscreamwarlock",
@@ -1340,7 +1324,7 @@
           "label": "Icy Veins Blazing Scream Warlock"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-fireballsorcerer",
@@ -1356,7 +1340,7 @@
           "label": "Icy Veins Fireball Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-pulverizedruid",
@@ -1377,7 +1361,7 @@
           "label": "Icy Veins Pulverize Druid"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-furywarriorforever",
@@ -1398,7 +1382,7 @@
           "label": "ClassicWoW.gg Fury Warrior (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-retributionpaladinforever",
@@ -1419,7 +1403,7 @@
           "label": "ClassicWoW.gg Retribution Paladin (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-enhancementshamanforever",
@@ -1440,7 +1424,7 @@
           "label": "ClassicWoW.gg Enhancement Shaman (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-combatrogueforever",
@@ -1461,7 +1445,7 @@
           "label": "ClassicWoW.gg Combat Rogue (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-beastmasteryhunterforever",
@@ -1482,7 +1466,7 @@
           "label": "ClassicWoW.gg Beast Mastery Hunter (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-afflictionwarlockforever",
@@ -1503,7 +1487,7 @@
           "label": "ClassicWoW.gg Affliction Warlock (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-frostmageforever",
@@ -1524,7 +1508,7 @@
           "label": "ClassicWoW.gg Frost Mage (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-shadowpriestforever",
@@ -1545,7 +1529,7 @@
           "label": "ClassicWoW.gg Shadow Priest (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-holypriestforever",
@@ -1566,116 +1550,20 @@
           "label": "ClassicWoW.gg Holy Priest (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
-      "id": "d4-snap-shadowrogue",
-      "game": "d4",
-      "className": "Rogue",
-      "buildName": "Shadow Rogue",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/shadow-rogue-guide",
-          "label": "Maxroll Shadow Rogue"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-flurryrogue",
-      "game": "d4",
-      "className": "Rogue",
-      "buildName": "Flurry Rogue",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/flurry-rogue-guide",
-          "label": "Maxroll Flurry Rogue"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-golemnecromancer",
-      "game": "d4",
-      "className": "Necromancer",
-      "buildName": "Golem Necromancer",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/golem-necromancer-guide",
-          "label": "Maxroll Golem Necromancer"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-shreddruid",
+      "id": "d4-snap-companiondruidleveling",
       "game": "d4",
       "className": "Druid",
-      "buildName": "Shred Druid",
+      "buildName": "Companion Druid Leveling",
       "tier": null,
       "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
       "sources": [
         {
           "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/shred-druid-guide",
-          "label": "Maxroll Shred Druid"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-doomwarlock",
-      "game": "d4",
-      "className": "Warlock",
-      "buildName": "Doom Warlock",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
-          "label": "Maxroll Doom Warlock"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-boulderdruid",
-      "game": "d4",
-      "className": "Druid",
-      "buildName": "Boulder Druid",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/boulder-druid-guide",
-          "label": "Maxroll Boulder Druid"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-companiondruid",
-      "game": "d4",
-      "className": "Druid",
-      "buildName": "Companion Druid",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/companion-druid-guide",
-          "label": "Maxroll Companion Druid"
+          "url": "https://maxroll.gg/d4/build-guides/companion-druid-leveling-guide",
+          "label": "Maxroll Companion Druid Leveling"
         },
         {
           "site": "Icy Veins",
@@ -1683,103 +1571,23 @@
           "label": "Icy Veins Companion Druid Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
-      "id": "d4-snap-laceratedruid",
+      "id": "d4-snap-zenithpaladin",
       "game": "d4",
-      "className": "Druid",
-      "buildName": "Lacerate Druid",
+      "className": "Paladin",
+      "buildName": "Zenith Paladin",
       "tier": null,
       "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
       "sources": [
         {
           "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/lacerate-druid-guide",
-          "label": "Maxroll Lacerate Druid"
+          "url": "https://maxroll.gg/d4/build-guides/zenith-paladin-guide",
+          "label": "Maxroll Zenith Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-dreadclawswarlock",
-      "game": "d4",
-      "className": "Warlock",
-      "buildName": "Dread Claws Warlock",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/dread-claws-warlock-guide",
-          "label": "Maxroll Dread Claws Warlock"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-barragerogue",
-      "game": "d4",
-      "className": "Rogue",
-      "buildName": "Barrage Rogue",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/barrage-rogue-guide",
-          "label": "Maxroll Barrage Rogue"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-rainofarrowsrogue",
-      "game": "d4",
-      "className": "Rogue",
-      "buildName": "Rain Of Arrows Rogue",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/rain-of-arrows-rogue-guide",
-          "label": "Maxroll Rain Of Arrows Rogue"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-heartseekerroguespecialized",
-      "game": "d4",
-      "className": "Rogue",
-      "buildName": "Heartseeker Rogue Specialized",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/heartseeker-rogue-specialized-guide",
-          "label": "Maxroll Heartseeker Rogue Specialized"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-poisonrainofarrowsrogue",
-      "game": "d4",
-      "className": "Rogue",
-      "buildName": "Poison Rain Of Arrows Rogue",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/poison-rain-of-arrows-rogue-guide",
-          "label": "Maxroll Poison Rain Of Arrows Rogue"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-poisonbarragerogue",
@@ -1795,39 +1603,39 @@
           "label": "Maxroll Poison Barrage Rogue"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
-      "id": "d4-snap-penetratingshotrogue",
+      "id": "d4-snap-shadowrogue",
       "game": "d4",
       "className": "Rogue",
-      "buildName": "Penetrating Shot Rogue",
+      "buildName": "Shadow Rogue",
       "tier": null,
       "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
       "sources": [
         {
           "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/penetrating-shot-rogue-guide",
-          "label": "Maxroll Penetrating Shot Rogue"
+          "url": "https://maxroll.gg/d4/build-guides/shadow-rogue-guide",
+          "label": "Maxroll Shadow Rogue"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
-      "id": "d4-snap-trampledruid",
+      "id": "d4-snap-flurryrogue",
       "game": "d4",
-      "className": "Druid",
-      "buildName": "Trample Druid",
+      "className": "Rogue",
+      "buildName": "Flurry Rogue",
       "tier": null,
       "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
       "sources": [
         {
           "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/trample-druid-guide",
-          "label": "Maxroll Trample Druid"
+          "url": "https://maxroll.gg/d4/build-guides/flurry-rogue-guide",
+          "label": "Maxroll Flurry Rogue"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-auradin",
@@ -1843,150 +1651,108 @@
           "label": "Maxroll Auradin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
-      "id": "d4-snap-stormstrikedruid",
-      "game": "d4",
-      "className": "Druid",
-      "buildName": "Storm Strike Druid",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/storm-strike-druid-guide",
-          "label": "Maxroll Storm Strike Druid"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-rendbarbarianleveling",
-      "game": "d4",
-      "className": "Barbarian",
-      "buildName": "Rend Barbarian Leveling",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/rend-barbarian-leveling-guide",
-          "label": "Maxroll Rend Barbarian Leveling"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-frenzybarbarianleveling",
-      "game": "d4",
-      "className": "Barbarian",
-      "buildName": "Frenzy Barbarian Leveling",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/frenzy-barbarian-leveling-guide",
-          "label": "Maxroll Frenzy Barbarian Leveling"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-doubleswingbarbarianleveling",
-      "game": "d4",
-      "className": "Barbarian",
-      "buildName": "Double Swing Barbarian Leveling",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/double-swing-barbarian-leveling-guide",
-          "label": "Maxroll Double Swing Barbarian Leveling"
-        },
-        {
-          "site": "Icy Veins",
-          "url": "https://www.icy-veins.com/d4/guides/double-swing-barbarian-leveling-build",
-          "label": "Icy Veins Double Swing Barbarian Leveling"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-hammeroftheancientsbarbarianleveling",
-      "game": "d4",
-      "className": "Barbarian",
-      "buildName": "Hammer Of The Ancients Barbarian Leveling",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/hammer-of-the-ancients-barbarian-leveling-guide",
-          "label": "Maxroll Hammer Of The Ancients Barbarian Leveling"
-        },
-        {
-          "site": "Icy Veins",
-          "url": "https://www.icy-veins.com/d4/guides/hammer-of-the-ancients-barbarian-leveling-build",
-          "label": "Icy Veins Hammer Of The Ancients Barbarian Leveling"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-earthquakebarbarian",
-      "game": "d4",
-      "className": "Barbarian",
-      "buildName": "Earthquake Barbarian",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/earthquake-barbarian-guide",
-          "label": "Maxroll Earthquake Barbarian"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-flurryrogueleveling",
+      "id": "d4-snap-deathtraprogue",
       "game": "d4",
       "className": "Rogue",
-      "buildName": "Flurry Rogue Leveling",
+      "buildName": "Death Trap Rogue",
       "tier": null,
       "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
       "sources": [
         {
           "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/flurry-rogue-leveling-guide",
-          "label": "Maxroll Flurry Rogue Leveling"
+          "url": "https://maxroll.gg/d4/build-guides/death-trap-rogue-guide",
+          "label": "Maxroll Death Trap Rogue"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-lightningstormdruid",
+      "game": "d4",
+      "className": "Druid",
+      "buildName": "Lightning Storm Druid",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/lightning-storm-druid-guide",
+          "label": "Maxroll Lightning Storm Druid"
         },
         {
           "site": "Icy Veins",
-          "url": "https://www.icy-veins.com/d4/guides/flurry-rogue-leveling-build",
-          "label": "Icy Veins Flurry Rogue Leveling"
+          "url": "https://www.icy-veins.com/d4/guides/lightning-storm-druid-leveling-build",
+          "label": "Icy Veins Lightning Storm Druid Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
-      "id": "d4-snap-cataclysmdruid",
+      "id": "d4-snap-trampledruid",
       "game": "d4",
       "className": "Druid",
-      "buildName": "Cataclysm Druid",
+      "buildName": "Trample Druid",
       "tier": null,
       "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
       "sources": [
         {
           "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/cataclysm-druid-build-guide",
-          "label": "Maxroll Cataclysm Druid"
+          "url": "https://maxroll.gg/d4/build-guides/trample-druid-guide",
+          "label": "Maxroll Trample Druid"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-meteorsorcerer",
+      "game": "d4",
+      "className": "Sorcerer",
+      "buildName": "Meteor Sorcerer",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/meteor-sorcerer-guide",
+          "label": "Maxroll Meteor Sorcerer"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-laceratedruid",
+      "game": "d4",
+      "className": "Druid",
+      "buildName": "Lacerate Druid",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/lacerate-druid-guide",
+          "label": "Maxroll Lacerate Druid"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-doomwarlock",
+      "game": "d4",
+      "className": "Warlock",
+      "buildName": "Doom Warlock",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+          "label": "Maxroll Doom Warlock"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-divinelancepaladin",
@@ -2007,7 +1773,23 @@
           "label": "Icy Veins Divine Lance Paladin Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-stormstrikedruid",
+      "game": "d4",
+      "className": "Druid",
+      "buildName": "Storm Strike Druid",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/storm-strike-druid-guide",
+          "label": "Maxroll Storm Strike Druid"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-trampleslidedruid",
@@ -2023,7 +1805,278 @@
           "label": "Maxroll Trampleslide Druid"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-cataclysmdruid",
+      "game": "d4",
+      "className": "Druid",
+      "buildName": "Cataclysm Druid",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/cataclysm-druid-build-guide",
+          "label": "Maxroll Cataclysm Druid"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-golemnecromancer",
+      "game": "d4",
+      "className": "Necromancer",
+      "buildName": "Golem Necromancer",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/golem-necromancer-guide",
+          "label": "Maxroll Golem Necromancer"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-shreddruid",
+      "game": "d4",
+      "className": "Druid",
+      "buildName": "Shred Druid",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/shred-druid-guide",
+          "label": "Maxroll Shred Druid"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-boulderdruid",
+      "game": "d4",
+      "className": "Druid",
+      "buildName": "Boulder Druid",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/boulder-druid-guide",
+          "label": "Maxroll Boulder Druid"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-dreadclawswarlock",
+      "game": "d4",
+      "className": "Warlock",
+      "buildName": "Dread Claws Warlock",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/dread-claws-warlock-guide",
+          "label": "Maxroll Dread Claws Warlock"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-barragerogue",
+      "game": "d4",
+      "className": "Rogue",
+      "buildName": "Barrage Rogue",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/barrage-rogue-guide",
+          "label": "Maxroll Barrage Rogue"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-rainofarrowsrogue",
+      "game": "d4",
+      "className": "Rogue",
+      "buildName": "Rain Of Arrows Rogue",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/rain-of-arrows-rogue-guide",
+          "label": "Maxroll Rain Of Arrows Rogue"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-heartseekerroguespecialized",
+      "game": "d4",
+      "className": "Rogue",
+      "buildName": "Heartseeker Rogue Specialized",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/heartseeker-rogue-specialized-guide",
+          "label": "Maxroll Heartseeker Rogue Specialized"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-poisonrainofarrowsrogue",
+      "game": "d4",
+      "className": "Rogue",
+      "buildName": "Poison Rain Of Arrows Rogue",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/poison-rain-of-arrows-rogue-guide",
+          "label": "Maxroll Poison Rain Of Arrows Rogue"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-penetratingshotrogue",
+      "game": "d4",
+      "className": "Rogue",
+      "buildName": "Penetrating Shot Rogue",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/penetrating-shot-rogue-guide",
+          "label": "Maxroll Penetrating Shot Rogue"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-rendbarbarianleveling",
+      "game": "d4",
+      "className": "Barbarian",
+      "buildName": "Rend Barbarian Leveling",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/rend-barbarian-leveling-guide",
+          "label": "Maxroll Rend Barbarian Leveling"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-frenzybarbarianleveling",
+      "game": "d4",
+      "className": "Barbarian",
+      "buildName": "Frenzy Barbarian Leveling",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/frenzy-barbarian-leveling-guide",
+          "label": "Maxroll Frenzy Barbarian Leveling"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-doubleswingbarbarianleveling",
+      "game": "d4",
+      "className": "Barbarian",
+      "buildName": "Double Swing Barbarian Leveling",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/double-swing-barbarian-leveling-guide",
+          "label": "Maxroll Double Swing Barbarian Leveling"
+        },
+        {
+          "site": "Icy Veins",
+          "url": "https://www.icy-veins.com/d4/guides/double-swing-barbarian-leveling-build",
+          "label": "Icy Veins Double Swing Barbarian Leveling"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-hammeroftheancientsbarbarianleveling",
+      "game": "d4",
+      "className": "Barbarian",
+      "buildName": "Hammer Of The Ancients Barbarian Leveling",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/hammer-of-the-ancients-barbarian-leveling-guide",
+          "label": "Maxroll Hammer Of The Ancients Barbarian Leveling"
+        },
+        {
+          "site": "Icy Veins",
+          "url": "https://www.icy-veins.com/d4/guides/hammer-of-the-ancients-barbarian-leveling-build",
+          "label": "Icy Veins Hammer Of The Ancients Barbarian Leveling"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-earthquakebarbarian",
+      "game": "d4",
+      "className": "Barbarian",
+      "buildName": "Earthquake Barbarian",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/earthquake-barbarian-guide",
+          "label": "Maxroll Earthquake Barbarian"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "d4-snap-flurryrogueleveling",
+      "game": "d4",
+      "className": "Rogue",
+      "buildName": "Flurry Rogue Leveling",
+      "tier": null,
+      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
+      "sources": [
+        {
+          "site": "Maxroll",
+          "url": "https://maxroll.gg/d4/build-guides/flurry-rogue-leveling-guide",
+          "label": "Maxroll Flurry Rogue Leveling"
+        },
+        {
+          "site": "Icy Veins",
+          "url": "https://www.icy-veins.com/d4/guides/flurry-rogue-leveling-build",
+          "label": "Icy Veins Flurry Rogue Leveling"
+        }
+      ],
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-rocksplitterspiritborn",
@@ -2039,44 +2092,7 @@
           "label": "Maxroll Rock Splitter Spiritborn"
         }
       ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-zenithpaladin",
-      "game": "d4",
-      "className": "Paladin",
-      "buildName": "Zenith Paladin",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/zenith-paladin-guide",
-          "label": "Maxroll Zenith Paladin"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-lightningstormdruidleveling",
-      "game": "d4",
-      "className": "Druid",
-      "buildName": "Lightning Storm Druid Leveling",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/lightning-storm-druid-leveling-guide",
-          "label": "Maxroll Lightning Storm Druid Leveling"
-        },
-        {
-          "site": "Icy Veins",
-          "url": "https://www.icy-veins.com/d4/guides/lightning-storm-druid-leveling-build",
-          "label": "Icy Veins Lightning Storm Druid Leveling"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-bloodsurgenecromancerleveling",
@@ -2092,7 +2108,7 @@
           "label": "Maxroll Blood Surge Necromancer Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-crushinghandspiritborn",
@@ -2108,7 +2124,7 @@
           "label": "Maxroll Crushing Hand Spiritborn"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-lungingstrikebarbarian",
@@ -2124,7 +2140,7 @@
           "label": "Maxroll Lunging Strike Barbarian"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-bloodlancenecromancer",
@@ -2140,7 +2156,7 @@
           "label": "Maxroll Blood Lance Necromancer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-zealpaladin",
@@ -2156,7 +2172,7 @@
           "label": "Maxroll Zeal Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-blessedhammerpaladin",
@@ -2177,7 +2193,7 @@
           "label": "Icy Veins Blessed Hammer Paladin Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-flaybarbarian",
@@ -2193,7 +2209,7 @@
           "label": "Maxroll Flay Barbarian"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-stingerspiritborn",
@@ -2209,7 +2225,7 @@
           "label": "Maxroll Stinger Spiritborn"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-lunaticwarlockleveling",
@@ -2225,7 +2241,7 @@
           "label": "Maxroll Lunatic Warlock Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-shieldchargepaladin",
@@ -2241,7 +2257,7 @@
           "label": "Maxroll Shield Charge Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-fistoftheheavenspaladin",
@@ -2257,7 +2273,7 @@
           "label": "Maxroll Fist Of The Heavens Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-advancepaladin",
@@ -2273,7 +2289,7 @@
           "label": "Maxroll Advance Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-mightythrowbarbarian",
@@ -2289,7 +2305,7 @@
           "label": "Maxroll Mighty Throw Barbarian"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-kickdeathblow",
@@ -2305,7 +2321,7 @@
           "label": "Maxroll Kick Death Blow"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-upheavalbarbarian",
@@ -2321,7 +2337,7 @@
           "label": "Maxroll Upheaval Barbarian"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-brandishpaladin",
@@ -2337,7 +2353,7 @@
           "label": "Maxroll Brandish Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-frozenorbsorcerer",
@@ -2353,7 +2369,7 @@
           "label": "Maxroll Frozen Orb Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-hydrasorcerer",
@@ -2369,23 +2385,7 @@
           "label": "Maxroll Hydra Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
-    },
-    {
-      "id": "d4-snap-meteorsorcerer",
-      "game": "d4",
-      "className": "Sorcerer",
-      "buildName": "Meteor Sorcerer",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/meteor-sorcerer-guide",
-          "label": "Maxroll Meteor Sorcerer"
-        }
-      ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-balllightningsorcerer",
@@ -2401,7 +2401,7 @@
           "label": "Maxroll Ball Lightning Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-iceshardssorcerer",
@@ -2417,7 +2417,7 @@
           "label": "Maxroll Ice Shards Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-incineratesorcerer",
@@ -2433,7 +2433,7 @@
           "label": "Maxroll Incinerate Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-icespikessorcerer",
@@ -2449,7 +2449,7 @@
           "label": "Maxroll Ice Spikes Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-minionnecromancerleveling",
@@ -2465,7 +2465,7 @@
           "label": "Maxroll Minion Necromancer Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-armyofthedeadnecromancer",
@@ -2481,7 +2481,7 @@
           "label": "Maxroll Army Of The Dead Necromancer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-bloodwavenecromancer",
@@ -2497,7 +2497,7 @@
           "label": "Maxroll Blood Wave Necromancer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-barragerogueleveling",
@@ -2513,7 +2513,7 @@
           "label": "Maxroll Barrage Rogue Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-heartseekerrogueleveling",
@@ -2529,7 +2529,7 @@
           "label": "Maxroll Heartseeker Rogue Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-shieldofretributionpaladinleveling",
@@ -2545,7 +2545,7 @@
           "label": "Maxroll Shield Of Retribution Paladin Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-shreddruidleveling",
@@ -2566,7 +2566,7 @@
           "label": "Icy Veins Shred Druid Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-tornadodruid",
@@ -2582,7 +2582,7 @@
           "label": "Maxroll Tornado Druid"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-severnecromancerendgame",
@@ -2598,7 +2598,7 @@
           "label": "Maxroll Sever Necromancer Endgame"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-bonespiritnecromancer",
@@ -2614,7 +2614,7 @@
           "label": "Maxroll Bone Spirit Necromancer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-supportpaladin",
@@ -2630,7 +2630,7 @@
           "label": "Maxroll Support Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-wingstrikespaladin",
@@ -2646,7 +2646,7 @@
           "label": "Maxroll Wing Strikes Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-clashpaladin",
@@ -2662,7 +2662,7 @@
           "label": "Maxroll Clash Paladin"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-firewallsorcerer",
@@ -2678,7 +2678,7 @@
           "label": "Maxroll Firewall Sorcerer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-blizzardsorcerer",
@@ -2699,7 +2699,7 @@
           "label": "Icy Veins Blizzard Sorcerer Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-razorwingsspiritborn",
@@ -2715,7 +2715,7 @@
           "label": "Maxroll Razor Wings Spiritborn"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-quillvolleyspiritborn",
@@ -2736,7 +2736,7 @@
           "label": "Icy Veins Quill Volley Spiritborn Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-rocksplitterthornsspiritbornleveling",
@@ -2752,7 +2752,7 @@
           "label": "Maxroll Rock Splitter Thorns Spiritborn Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-corpseexplosionnecromancer",
@@ -2768,7 +2768,7 @@
           "label": "Maxroll Corpse Explosion Necromancer"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-minionwarlock",
@@ -2784,7 +2784,7 @@
           "label": "Maxroll Minion Warlock"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-paybackspiritbornleveling",
@@ -2800,7 +2800,7 @@
           "label": "Icy Veins Payback Spiritborn Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-chargedboltssorcererleveling",
@@ -2816,7 +2816,7 @@
           "label": "Icy Veins Charged Bolts Sorcerer Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-demonsummonerwarlockleveling",
@@ -2832,7 +2832,7 @@
           "label": "Icy Veins Demon Summoner Warlock Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-abyssrampagewarlockleveling",
@@ -2848,7 +2848,7 @@
           "label": "Icy Veins Abyss Rampage Warlock Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-summonernecromancerleveling",
@@ -2864,7 +2864,7 @@
           "label": "Icy Veins Summoner Necromancer Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-zealpaladinleveling",
@@ -2880,7 +2880,7 @@
           "label": "Icy Veins Zeal Paladin Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-hellfireabodianwarlockleveling",
@@ -2896,7 +2896,7 @@
           "label": "Icy Veins Hellfire Abodian Warlock Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-blessedshieldpaladinleveling",
@@ -2912,7 +2912,7 @@
           "label": "Icy Veins Blessed Shield Paladin Leveling"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-balancedruidforever",
@@ -2933,7 +2933,7 @@
           "label": "ClassicWoW.gg Balance Druid (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-feraldruidmeleedpsandforever",
@@ -2949,7 +2949,7 @@
           "label": "Icy Veins Feral Druid Melee Dps And (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-restorationdruidforever",
@@ -2970,7 +2970,7 @@
           "label": "ClassicWoW.gg Restoration Druid (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-marksmanshiphunterforever",
@@ -2991,7 +2991,7 @@
           "label": "ClassicWoW.gg Marksmanship Hunter (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-survivalhunterforever",
@@ -3012,7 +3012,7 @@
           "label": "ClassicWoW.gg Survival Hunter (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-arcanemageforever",
@@ -3033,7 +3033,7 @@
           "label": "ClassicWoW.gg Arcane Mage (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-firemageforever",
@@ -3054,7 +3054,7 @@
           "label": "ClassicWoW.gg Fire Mage (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-protectionpaladinforever",
@@ -3075,7 +3075,7 @@
           "label": "ClassicWoW.gg Protection Paladin (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-holypaladinforever",
@@ -3096,7 +3096,7 @@
           "label": "ClassicWoW.gg Holy Paladin (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-disciplinepriestforever",
@@ -3117,7 +3117,7 @@
           "label": "ClassicWoW.gg Discipline Priest (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-assassinationrogueforever",
@@ -3138,7 +3138,7 @@
           "label": "ClassicWoW.gg Assassination Rogue (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-subtletyrogueforever",
@@ -3159,7 +3159,7 @@
           "label": "ClassicWoW.gg Subtlety Rogue (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-elementalshamanforever",
@@ -3180,7 +3180,7 @@
           "label": "ClassicWoW.gg Elemental Shaman (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-restorationshamanforever",
@@ -3201,7 +3201,7 @@
           "label": "ClassicWoW.gg Restoration Shaman (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-demonologywarlockforever",
@@ -3222,7 +3222,7 @@
           "label": "ClassicWoW.gg Demonology Warlock (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-destructionwarlockforever",
@@ -3243,7 +3243,7 @@
           "label": "ClassicWoW.gg Destruction Warlock (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-armswarriorforever",
@@ -3264,7 +3264,7 @@
           "label": "ClassicWoW.gg Arms Warrior (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-protectionwarriorforever",
@@ -3285,7 +3285,7 @@
           "label": "ClassicWoW.gg Protection Warrior (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-catdruidforever",
@@ -3301,7 +3301,7 @@
           "label": "ClassicWoW.gg Cat Druid (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "forever-snap-beardruidforever",
@@ -3317,7 +3317,7 @@
           "label": "ClassicWoW.gg Bear Druid (Forever)"
         }
       ],
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "d4-snap-frenzybarbarian",
@@ -3427,22 +3427,6 @@
           "site": "Maxroll",
           "url": "https://maxroll.gg/d4/build-guides/arrow-storms-rogue-guide",
           "label": "Maxroll Arrow Storms Rogue"
-        }
-      ],
-      "fetchedAt": "2026-11-30"
-    },
-    {
-      "id": "d4-snap-deathtraprogue",
-      "game": "d4",
-      "className": "Rogue",
-      "buildName": "Death Trap Rogue",
-      "tier": null,
-      "summary": "Live guide on Maxroll. Open it for the current skill tree, gear and tuning notes — tiers come from the Maxroll and Icy Veins tier lists.",
-      "sources": [
-        {
-          "site": "Maxroll",
-          "url": "https://maxroll.gg/d4/build-guides/death-trap-rogue-guide",
-          "label": "Maxroll Death Trap Rogue"
         }
       ],
       "fetchedAt": "2026-11-30"
