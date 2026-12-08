@@ -1,4 +1,4 @@
-# BuildForge nightly sync — 2026-12-07
+# BuildForge nightly sync — 2026-12-08
 
 | Source | Index | Result |
 | --- | --- | --- |
