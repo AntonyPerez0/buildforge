@@ -1,4 +1,4 @@
-# BuildForge nightly sync — 2026-12-08
+# BuildForge nightly sync — 2026-12-09
 
 | Source | Index | Result |
 | --- | --- | --- |
@@ -14,6 +14,6 @@
 | Icy Veins Leveling tier list | https://www.icy-veins.com/d4/guides/leveling-tier-list/ | 23 guides across 3 tiers (read live) |
 | Icy Veins Raid & PvP tier list | https://www.icy-veins.com/wow-forever/tier-list-hub | 0 verified tiers kept (failed (HTTP 403)) |
 
-117 guides indexed · 32 carried from earlier runs · 148 tier placements across 5 tier lists
+118 guides indexed · 31 carried from earlier runs · 148 tier placements across 5 tier lists
 
 Verify or correct tiers in `src/data/synced/curated-meta.json` — they apply when a list has no clean live read in the last 30 days, or immediately with `npm run sync -- --offline --curated`.
